@@ -6,12 +6,12 @@ In this wiki, I will try to maintain a set of examples for each supported device
 
 ## Getting Started
 
-1. Copy the folder *Easyuino/Easyuino* of the repository to the Arduino Libraries folder (usually the destination folder copy to is something like this "C:\Program Files (x86)\Arduino\libraries") 
-2. Put *#include <Easyuino.h>* in your sketch file.
-3. In the top of the file where you want some of library code put, below the include of step 2, *using Easyuino::Relay* to use for example the relay API.
-4. Now you can use the Relay class in your file that offers the API to interact with a relay.
+1. Use GitHub download green button to get the llibrary as a .zip file
+2. Using your favorite IDE add the library selecting .zip file
+2.1 Using Arduino IDE got to to menu bar choose Sketch > Include Library and select the .zip file downloaded in 1.
+3. Have fun!!!
 
-Advice: See the section of [Examples](https://github.com/Strabox/Easyuino/wiki#api-usage-examples) to catch the usage idea easily together with a set of common usages for each sensor/device.
+**Advice: See the section of [Examples](https://github.com/Strabox/Easyuino/wiki#api-usage-examples) to catch the usage idea easily together with a set of common usages for each sensor/device.**
 
 ## API Usage Examples
 
