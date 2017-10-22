@@ -36,13 +36,13 @@ So I decided to use static memory allocation whenever possible to maintain heap 
 
 ### Modular API
 
-Most of Arduinos have a very little ROM memory to store code (e.g: Arduino Uno Rev3 has 28KB available to store code). To reduce the library footprint I made the API modular explained below with a simple example:
+Most of Arduino boards have a very little ROM memory to store code (e.g: Arduino Uno Rev3 has 28KB available to store code). To reduce the library footprint I made the API modular explained below with a simple example:
 
 ```cpp 
-Relay simpleRelay();
+Relay simpleRelay = Relay();
 simpleRelay.doCommonFunction();
 //...
-RelayAdvanced advancedRelay();
+RelayAdvanced advancedRelay = RelayAdvanced();
 advancedRelay.doCommonFunction();
 advancedRelay.doAdvancedFunction();
 ```
