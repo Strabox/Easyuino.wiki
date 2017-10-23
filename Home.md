@@ -26,14 +26,6 @@ Links for the usage examples per device:
 
 Note: These Examples are the same that are in the examples folder of Easyuino library.
 
-## Important Features (Advanced)
-
-### Static Memory Allocation
-
-One of the most important thing in low level programming is efficiency and small memory usage (e.g: Arduino Uno Rev3 has 2KB of SRAM to run the program).
-
-So I decided to use static memory allocation whenever possible to maintain heap fragmentation at bay. Whenever possible I decided to allocate the resources statically and only in special cases use dynamic allocation. This decision limits the API but it is a trade-off to maintain safe programs especially for beginners and at the same time try to use the minimum memory possible. If someone needs more resources can adjust the self-explanatory constants in header files.
-
 ## API Version System
 
 vMajor.Middle.Minor (e.g: v1.1.2)
@@ -43,6 +35,14 @@ The rules for the 3 digit version system are simple and described next:
 2. The Major number is incremented when there are made huge changes (many features introduced and the library looks much different) **OR** something is changed and breaks the compatibility with current version
 3. The Middle number is incremented when new functionalities are added (e.g: Relay API supports a new feature)
 4. The Minor number is incremented when bugs are fixed or very small and unnoticed changes are made to the library
+
+## Important Features (Advanced)
+
+### Static Memory Allocation
+
+One of the most important thing in low level programming is efficiency and small memory usage (e.g: Arduino Uno Rev3 has 2KB of SRAM to run the program).
+
+So I decided to use static memory allocation whenever possible to maintain heap fragmentation at bay. Whenever possible I decided to allocate the resources statically and only in special cases use dynamic allocation. This decision limits the API but it is a trade-off to maintain safe programs especially for beginners and at the same time try to use the minimum memory possible. If someone needs more resources can adjust the self-explanatory constants in header files.
 
 ### Modular API
 
