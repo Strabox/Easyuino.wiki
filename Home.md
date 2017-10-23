@@ -34,6 +34,16 @@ One of the most important thing in low level programming is efficiency and small
 
 So I decided to use static memory allocation whenever possible to maintain heap fragmentation at bay. Whenever possible I decided to allocate the resources statically and only in special cases use dynamic allocation. This decision limits the API but it is a trade-off to maintain safe programs especially for beginners and at the same time try to use the minimum memory possible. If someone needs more resources can adjust the self-explanatory constants in header files.
 
+## API Version System
+
+vMajor.Middle.Minor (e.g: v1.1.2)
+
+The rules for the 3 digit version system are simple and described next:
+1. The first version launched was the v1.0.0 (It was a bit basic and incomplete when launched)
+2. The Major number is incremented when there are made huge changes (many features introduced and the library looks much different) **OR** something is changed and breaks the compatibility with current version
+3. The Middle number is incremented when new functionalities are added (e.g: Relay API supports a new feature)
+4. The Minor number is incremented when bugs are fixed or very small and unnoticed changes are made to the library
+
 ### Modular API
 
 Most of Arduino boards have a very little ROM memory to store code (e.g: Arduino Uno Rev3 has 28KB available to store code). To reduce the library footprint I made the API modular explained below with a simple example:
@@ -48,13 +58,3 @@ advancedRelay.doAdvancedFunction();
 ```
 
 In the example, we can see that the RelayAdvanced can do the same and more than Relay but will have more methods and need more memory. The user only needs to choose the one that offers the minimum functionality it needs.
-
-## API Version System
-
-vMajor.Middle.Minor (e.g: v1.1.2)
-
-The rules for the 3 digit version system are simple and described next:
-1. The first version launched was the v1.0.0 (It was a bit incomplete when launched)
-2. The Major number is incremented when there are made huge changes in the library or something is changed and breaks the compatibility with previous versions
-3. The Middle number is incremented when new functionalities are added (e.g: Relay API supports a new feature)
-4. The Minor number is incremented when bugs are fixed or very small and unnoticed changes are made to the library
