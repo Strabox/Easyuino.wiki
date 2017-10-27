@@ -7,7 +7,7 @@ RelayNamedExample.ino
 
 using Easyuino::RelayNamed;  // Necessary in order to use RelayNamed
 
-int arduinoPin = 6;				// Arduino pin that controls the relay
+int arduinoPin = 6;	        // Arduino pin that controls the relay
 char* controlledDevice = "Lamp";// The difference for normal relay is that the relay stays with a name identifier name attached	
 
 RelayNamed relayNamed(arduinoPin, controlledDevice);  // Create the RelayNamed object that exposes the API to use
