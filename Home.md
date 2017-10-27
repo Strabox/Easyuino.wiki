@@ -18,9 +18,11 @@ In this wiki, I will try to maintain a set of examples for each supported device
 
 Links for the usage examples per sensor/device:
 
-* Relay examples ([Relay](https://github.com/Strabox/Easyuino/wiki/Relay-examples), [Named Relay](https://github.com/Strabox/Easyuino/wiki/Named-Relay-Examples))
-* Leds examples ([RGB led](https://github.com/Strabox/Easyuino/wiki/RGBLed-examples))
-* Ultrasonic Module ([Distance Meter](https://github.com/Strabox/Easyuino/wiki/Distance-Meter-examples) , [Distance Meter Non Block](https://github.com/Strabox/Easyuino/wiki/Distance-Meter-Non-Block-example), [Distance Meter Accurate](https://github.com/Strabox/Easyuino/wiki/Distance-Meter-Accurate-example))
+* Simple Sensors/Devices
+** Relay examples ([Relay](https://github.com/Strabox/Easyuino/wiki/Relay-examples), [Named Relay](https://github.com/Strabox/Easyuino/wiki/Named-Relay-Examples))
+** Leds examples ([RGB led](https://github.com/Strabox/Easyuino/wiki/RGBLed-examples))
+** Ultrasonic Module ([Distance Meter](https://github.com/Strabox/Easyuino/wiki/Distance-Meter-examples) , [Distance Meter Non Block](https://github.com/Strabox/Easyuino/wiki/Distance-Meter-Non-Block-example), [Distance Meter Accurate](https://github.com/Strabox/Easyuino/wiki/Distance-Meter-Accurate-example))
+** Advanced/Complex Devices
 
 **Note:** These Examples are exactly the same as the ones in the examples folder of the library
 
