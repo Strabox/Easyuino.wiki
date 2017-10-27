@@ -1,6 +1,6 @@
 # Easyuino
 
-**Disclaimer!!!: I am not an Electrotechnical Engineer, not even an expert, I'm a simple Computer Scientist and Engineer that is an enthusiast of Arduino probably as the users of the Easyuino library, so my knowledge in electronics is very limited.**
+**Disclaimer!!!: I am not an Electrotechnical Engineer, not even an expert, I'm a simple Computer Scientist and Engineer that is an enthusiast of Arduino probably as the users of the Easyuino library, so my knowledge in electronics is not the best.**
 
 In this wiki, I will try to maintain a set of examples for each supported device with a simple electronic scheme on how to mount the circuit using Arduino Uno and an example of the code using the Easyuino API with common use cases. After the examples are done if my time allows it I will try to write/maintain a more detailed API specification.
 
@@ -12,7 +12,9 @@ In this wiki, I will try to maintain a set of examples for each supported device
 
 **Advice: See the section of [Examples](https://github.com/Strabox/Easyuino/wiki#api-usage-examples) to catch the usage idea easily together with a set of common usages for each sensor/device.**
 
-## API Usage Examples
+## Usage Examples
+
+**Important!!:** When looking for how to use a device look at the examples below from the left to right because the left ones are the simples and have a limited set of features that probably will be enough for beginners. The examples at right normally provide more advanced features that are improvements over the basic ones.
 
 Links for the usage examples per sensor/device:
 
