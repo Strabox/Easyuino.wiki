@@ -17,10 +17,7 @@ In this wiki, I will try to maintain a set of examples for each supported device
 Links for the usage examples per device:
 
 * Relay examples ([Relay](https://github.com/Strabox/Easyuino/wiki/Relay-examples), [Named Relay](https://github.com/Strabox/Easyuino/wiki/Named-Relay-Examples), ...)
-* Displays examples ([OLED Lcd](https://github.com/Strabox/Easyuino/wiki/OLED-lcd-examples), [Seven Segments Display](https://github.com/Strabox/Easyuino/wiki/Seven-Segments-Display-examples) , ...)
-* Infra-Red Receiver examples ([Simple Infra Red receiver](https://github.com/Strabox/Easyuino/wiki/InfraRedReceiver-examples), ...)
 * Leds examples ([RGB led](https://github.com/Strabox/Easyuino/wiki/RGBLed-examples), ...)
-* Water Detector examples ([Simple Rain Detector](https://github.com/Strabox/Easyuino/wiki/RainDetector-examples), ...)
 * Ultrasonic module ([Ulrasonic as Distance Meter](https://github.com/Strabox/Easyuino/wiki/Distance-Meter-examples) , ...)
 
 Note: These Examples are the same that are in the examples folder of Easyuino library.
