@@ -10,7 +10,7 @@ In this wiki, I will try to maintain a set of examples for each supported device
 2. Using Arduino IDE got to menu bar choose **Sketch > Include Library** and select the .zip file downloaded in 1.
 3. Have fun!!!
 
-**Advice: See the section of [Examples](https://github.com/Strabox/Easyuino/wiki#api-usage-examples) to catch the usage idea easily together with a set of common usages for each sensor/device.**
+**Advice: See the section of [Examples](https://github.com/Strabox/Easyuino/wiki#usage-examples) to catch the usage idea easily together with a set of common usages for each sensor/device.**
 
 ## Usage Examples
 
