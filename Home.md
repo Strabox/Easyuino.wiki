@@ -14,21 +14,21 @@ In this wiki, I will try to maintain a set of examples for each supported device
 
 ## API Usage Examples
 
-Links for the usage examples per device:
+Links for the usage examples per sensor/device:
 
 * Relay examples ([Relay](https://github.com/Strabox/Easyuino/wiki/Relay-examples), [Named Relay](https://github.com/Strabox/Easyuino/wiki/Named-Relay-Examples), ...)
 * Leds examples ([RGB led](https://github.com/Strabox/Easyuino/wiki/RGBLed-examples), ...)
-* Ultrasonic module ([Ulrasonic as Distance Meter](https://github.com/Strabox/Easyuino/wiki/Distance-Meter-examples) , ...)
+* Ultrasonic module ([Ultrasonic as Distance Meter](https://github.com/Strabox/Easyuino/wiki/Distance-Meter-examples) , ...)
 
-Note: These Examples are the same that are in the examples folder of Easyuino library.
+**Note:** These Examples are exactly the same as the ones in the examples folder of the library
 
 ## API Version System
 
 vMajor.Middle.Minor (e.g: v1.1.2)
 
 The rules for the 3 digit version system are simple and described next:
-1. The first version launched was the v1.0.0 (It was a bit basic and incomplete when launched)
-2. The Major number is incremented when there are made huge changes (many features introduced and the library looks much different) **OR** something is changed and breaks the compatibility with current version
+1. The first version launched was the v1.0.0
+2. The Major number is incremented when there are made huge changes (many features introduced and the library looks very different) **OR** something is changed and breaks the compatibility with the previous version
 3. The Middle number is incremented when new functionalities are added (e.g: Relay API supports a new feature)
 4. The Minor number is incremented when bugs are fixed or very small and unnoticed changes are made to the library
 
