@@ -37,6 +37,8 @@ The rules for the 3 digit version system are simple and described next:
 3. The Middle number is incremented when new functionalities are added (e.g: Relay API supports a new feature)
 4. The Minor number is incremented when bugs are fixed or very small and unnoticed changes are made to the library
 
+To more details of the versioning system used: http://semver.org/
+
 ## Important Features (Advanced)
 
 ### Static Memory Allocation
